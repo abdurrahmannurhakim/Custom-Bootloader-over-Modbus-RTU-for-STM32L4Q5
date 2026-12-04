@@ -1,9 +1,0 @@
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:12:26:Flash_WaitAndClearErrors	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:25:10:Flash_GetPage	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:29:10:Flash_GetBank	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:36:19:eraseFlashPage	40	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:62:19:writeToInternalFlash	48	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:103:19:readFromInternalFlash	24	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:113:9:isFlashRangeEmpty	32	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:133:9:isFlashPageEmpty	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Modules\Internal Memory\internal_flash.c:142:19:formatDataWithCheck	24	static

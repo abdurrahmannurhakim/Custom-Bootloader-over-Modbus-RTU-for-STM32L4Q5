@@ -1,2 +1,0 @@
-   text	   data	    bss	    dec	    hex	filename
-  72464	    148	  38148	 110760	  1b0a8	D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\build-Patched-O0/bootloader.elf

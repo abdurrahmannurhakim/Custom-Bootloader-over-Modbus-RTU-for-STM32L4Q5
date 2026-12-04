@@ -1,2 +1,0 @@
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\UARTCallback.c:23:6:HAL_UART_TxCpltCallback	32	static,ignoring_inline_asm
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\UARTCallback.c:55:6:HAL_UART_RxCpltCallback	40	static,ignoring_inline_asm

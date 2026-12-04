@@ -1,5 +1,0 @@
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_string.c:40:9:u8x8_GetStringLineCnt	0	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_string.c:66:13:u8x8_GetStringLineStart	0	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_string.c:93:6:u8x8_CopyStringLine	4	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_string.c:119:9:u8x8_DrawUTF8Line	40	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_string.c:159:9:u8x8_DrawUTF8Lines	48	static

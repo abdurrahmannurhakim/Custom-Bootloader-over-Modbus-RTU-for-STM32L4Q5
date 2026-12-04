@@ -1,5 +1,0 @@
-
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\gui.c: In function 'u8x8_byte_4wire_hw_write_spi':
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\gui.c:31:46: warning: unused parameter 'u8x8' [-Wunused-parameter]
-   31 | uint8_t u8x8_byte_4wire_hw_write_spi(u8x8_t *u8x8, uint8_t msg, uint8_t arg_int,
-      |                                      ~~~~~~~~^~~~

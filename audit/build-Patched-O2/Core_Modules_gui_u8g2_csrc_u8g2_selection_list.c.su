@@ -1,5 +1,0 @@
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_selection_list.c:52:6:u8g2_DrawUTF8Line	72	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_selection_list.c:151:20:u8g2_draw_selection_list_line.isra	40	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_selection_list.c:128:13:u8g2_DrawUTF8Lines	64	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_selection_list.c:182:6:u8g2_DrawSelectionList	32	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_selection_list.c:203:9:u8g2_UserInterfaceSelectionList	88	static

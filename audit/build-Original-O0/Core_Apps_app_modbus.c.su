@@ -1,8 +1,0 @@
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Drivers\CMSIS\Include/core_cm4.h:1933:34:__NVIC_SystemReset	4	static,ignoring_inline_asm
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Apps\app_modbus.c:26:6:FloatToUint16	24	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Apps\app_modbus.c:35:7:Uint16ToFloat	24	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Apps\app_modbus.c:45:10:Uint16ToUint32	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Apps\app_modbus.c:48:6:PrintUartError	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Apps\app_modbus.c:67:13:Modbus_WriteStringToRegs	32	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Apps\app_modbus.c:95:6:ModbusThread	24	static,ignoring_inline_asm
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\audit\original\Core\Apps\app_modbus.c:249:6:thread_modbus	24	static

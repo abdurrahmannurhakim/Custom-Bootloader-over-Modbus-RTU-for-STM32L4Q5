@@ -1,6 +1,0 @@
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_hvline.c:133:6:u8g2_draw_hv_line_2dir	8	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_hvline.c:151:6:u8g2_DrawHVLine	4	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_hvline.c:204:6:u8g2_DrawHLine	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_hvline.c:213:6:u8g2_DrawVLine	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_hvline.c:222:6:u8g2_DrawPixel	16	static
-D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8g2_hvline.c:250:6:u8g2_SetDrawColor	0	static
