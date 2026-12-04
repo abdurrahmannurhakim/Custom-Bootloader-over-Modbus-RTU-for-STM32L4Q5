@@ -186,7 +186,7 @@ The Modbus slave ID and baud rate are set in `Core/Apps/app_modbus.c`; command v
 ## Author
 
 **Abdurrahman Nurhakim**  
-[Portfolio](https://abdurrahman-nurhakim.web.app/)
+[Web Portfolio](https://abdurrahman-nurhakim.web.app/)
 
 ## License
 
