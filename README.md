@@ -203,9 +203,6 @@ The Modbus slave ID and baud rate are set in `Core/Apps/app_modbus.c`; command v
 
 </details>
 
-## Verification
-
-The recorded audit reports builds at O0 and O2 and host tests using mocked HAL, including flash boundaries, protocol parsing and update state. These tests do not establish behavior on real hardware. Perform hardware tests for the actual updater, option-byte reload, application handoff, RS-485, watchdog, interrupted erase/program, and relevant device errata. See [audit/LAPORAN_AUDIT_STM32L4Q5.md](audit/LAPORAN_AUDIT_STM32L4Q5.md) for scope, reproduction and remaining risks.
 
 ## Author
 
