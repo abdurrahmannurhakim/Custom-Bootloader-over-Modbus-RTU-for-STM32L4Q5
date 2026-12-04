@@ -1,0 +1,4 @@
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_setup.c:40:9:u8x8_dummy_cb	0	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_setup.c:73:9:u8x8_d_null_cb	8	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_setup.c:95:6:u8x8_SetupDefaults	0	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\gui\u8g2\csrc\u8x8_setup.c:133:6:u8x8_Setup	0	static

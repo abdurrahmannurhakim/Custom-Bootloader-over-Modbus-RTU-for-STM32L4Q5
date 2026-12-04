@@ -1,0 +1,7 @@
+../Core/Modules/gui/u8g2/csrc/u8g2_hvline.c:62:16:u8g2_clip_intersection2	32	static
+../Core/Modules/gui/u8g2/csrc/u8g2_hvline.c:133:6:u8g2_draw_hv_line_2dir	40	static
+../Core/Modules/gui/u8g2/csrc/u8g2_hvline.c:151:6:u8g2_DrawHVLine	40	static
+../Core/Modules/gui/u8g2/csrc/u8g2_hvline.c:204:6:u8g2_DrawHLine	32	static
+../Core/Modules/gui/u8g2/csrc/u8g2_hvline.c:213:6:u8g2_DrawVLine	32	static
+../Core/Modules/gui/u8g2/csrc/u8g2_hvline.c:222:6:u8g2_DrawPixel	24	static
+../Core/Modules/gui/u8g2/csrc/u8g2_hvline.c:250:6:u8g2_SetDrawColor	16	static

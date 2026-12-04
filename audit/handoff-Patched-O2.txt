@@ -1,0 +1,12 @@
+080025d0 <BranchToFirmware>:
+ 80025d0:	2200      	movs	r2, #0
+ 80025d2:	f382 8814 	msr	CONTROL, r2
+ 80025d6:	f382 8809 	msr	PSP, r2
+ 80025da:	f382 8811 	msr	BASEPRI, r2
+ 80025de:	f382 8813 	msr	FAULTMASK, r2
+ 80025e2:	f380 8808 	msr	MSP, r0
+ 80025e6:	f3bf 8f4f 	dsb	sy
+ 80025ea:	f3bf 8f6f 	isb	sy
+ 80025ee:	b662      	cpsie	i
+ 80025f0:	4708      	bx	r1
+ 80025f2:	bf00      	nop

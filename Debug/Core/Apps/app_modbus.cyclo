@@ -1,0 +1,8 @@
+../Drivers/CMSIS/Include/core_cm4.h:1933:34:__NVIC_SystemReset	1
+../Core/Apps/app_modbus.c:21:16:UpdateFail	1
+../Core/Apps/app_modbus.c:29:9:BootloaderReadRequest	4
+../Core/Apps/app_modbus.c:40:9:BootloaderCommand	12
+../Core/Apps/app_modbus.c:75:9:BootloaderRegisters	17
+../Core/Apps/app_modbus.c:119:6:BootloaderAfterReply	1
+../Core/Apps/app_modbus.c:129:13:ModbusThread	7
+../Core/Apps/app_modbus.c:159:6:thread_modbus	2

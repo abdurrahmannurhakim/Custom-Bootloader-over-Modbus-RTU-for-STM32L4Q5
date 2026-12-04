@@ -1,0 +1,3 @@
+../Core/Modules/gui/gui.c:9:9:u8x8_stm32_gpio_and_delay	24	static
+../Core/Modules/gui/gui.c:31:9:u8x8_byte_4wire_hw_write_spi	24	static
+../Core/Modules/gui/gui.c:56:6:GUIInit	24	static

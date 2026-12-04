@@ -1,0 +1,2 @@
+../Core/Modules/gui/u8g2/csrc/u8g2_message.c:41:9:u8g2_draw_button_line	56	static
+../Core/Modules/gui/u8g2/csrc/u8g2_message.c:99:9:u8g2_UserInterfaceMessage	56	static

@@ -1,0 +1,2 @@
+../Core/Modules/modbus/UARTCallback.c:23:6:HAL_UART_TxCpltCallback	4
+../Core/Modules/modbus/UARTCallback.c:55:6:HAL_UART_RxCpltCallback	5

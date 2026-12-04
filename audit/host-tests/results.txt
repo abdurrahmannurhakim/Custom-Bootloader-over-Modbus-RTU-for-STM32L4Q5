@@ -1,0 +1,1 @@
+PASS: 261980 assertions; 100000 malformed-frame trials; flash bounds, bank mapping, vector checks, stream sizes, failures, ring overflow, legacy signature preservation and signature-then-RDP1 setup.

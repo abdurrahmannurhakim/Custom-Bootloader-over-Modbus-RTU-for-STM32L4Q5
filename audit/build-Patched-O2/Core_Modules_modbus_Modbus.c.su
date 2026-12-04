@@ -1,0 +1,17 @@
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:385:6:vTimerCallbackT35	32	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:402:6:vTimerCallbackTimeout	24	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:1258:9:getRxBuffer	16	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:1443:13:sendTxBuffer	32	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:970:6:StartTaskModbusMaster	80	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:98:6:RingAdd	4	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:113:9:RingGetAllBytes	12	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:118:9:RingGetNBytes	12	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:138:9:RingCountBytes	0	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:142:6:RingClear	0	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:164:6:ModbusInit	24	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:272:6:ModbusStart	8	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:562:6:StartTaskModbusSlave	120	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:712:6:ModbusQuery	16	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:723:6:ModbusQueryInject	16	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:1202:6:Modbus_DebugPrint	8	static
+D:\nitip c\Hakim Task\MVR STM32 2026\Firmware\AI Audit Bootloader\Core\Modules\modbus\Modbus.c:1390:10:calcCRC	4	static

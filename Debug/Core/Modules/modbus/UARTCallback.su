@@ -1,0 +1,2 @@
+../Core/Modules/modbus/UARTCallback.c:23:6:HAL_UART_TxCpltCallback	32	static,ignoring_inline_asm
+../Core/Modules/modbus/UARTCallback.c:55:6:HAL_UART_RxCpltCallback	40	static,ignoring_inline_asm

@@ -1,0 +1,9 @@
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:41:6:u8g2_ClearBuffer	1
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:52:13:u8g2_send_tile_row	1
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:73:13:u8g2_send_buffer	3
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:94:6:u8g2_SendBuffer	1
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:101:6:u8g2_SetBufferCurrTileRow	1
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:108:6:u8g2_FirstPage	2
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:117:9:u8g2_NextPage	3
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:154:6:u8g2_UpdateDisplayArea	3
+../Core/Modules/gui/u8g2/csrc/u8g2_buffer.c:179:6:u8g2_UpdateDisplay	1

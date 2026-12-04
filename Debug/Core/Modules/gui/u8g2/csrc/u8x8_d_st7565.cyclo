@@ -1,0 +1,14 @@
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:115:9:u8x8_d_st7565_common	8
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:212:9:u8x8_d_st7565_ea_dogm128	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:279:9:u8x8_d_st7565_lm6063	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:413:9:u8x8_d_st7565_64128n	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:478:9:u8x8_d_st7565_zolen_128x64	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:570:9:u8x8_d_st7565_nhd_c12832	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:660:9:u8x8_d_st7565_nhd_c12864	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:696:9:u8x8_d_st7565_jlx12864	1
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:759:9:u8x8_d_st7565_lm6059	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:850:9:u8x8_d_st7565_lx12864	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:942:9:u8x8_d_st7565_erc12864	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:1038:9:u8x8_d_st7565_erc12864_alt	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:1109:9:u8x8_d_nt7534_tg12864r	7
+../Core/Modules/gui/u8g2/csrc/u8x8_d_st7565.c:1203:9:u8x8_d_st7565_ea_dogm132	7
