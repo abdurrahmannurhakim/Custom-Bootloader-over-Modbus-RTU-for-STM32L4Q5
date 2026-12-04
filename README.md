@@ -125,27 +125,6 @@ The application spans both banks. Page numbers used by the HAL are bank-relative
 
 The active slave uses **ID 17**, **38400 baud, 8N1**, USART1 and the configured `USART1_DE` pin. The Modbus task waits 1500 ms before configuring and starting the slave; this is not a timed window that automatically launches the application. Addresses below are zero-based protocol register addresses. Use an RS-485 transceiver appropriate for the board and check pin assignments in the `.ioc` file.
 
-```mermaid
-flowchart TD
-    A[Modbus bootloader ready] --> B[FC06: register 100 = 10012]
-    B --> C[FC03 / FC04 read triggers application erase]
-    C --> D{Erase successful?}
-    D -- No --> X[Report error; restart update session]
-    D -- Yes --> E[FC06: register 100 = 10013]
-    E --> F[FC16: register 1000, image size and legacy wordSize]
-    F --> G[FC16: register 2000, sequential image data]
-    G --> H{All image bytes received?}
-    H -- No --> G
-    H -- Yes --> I[FC06: register 100 = 10014]
-    I --> J{Valid vectors and flash writes successful?}
-    J -- No --> X
-    J -- Yes --> K[Write first vector doubleword last]
-    K --> M{Write successful?}
-    M -- No --> X
-    M -- Yes --> N[Send response, then reset]
-    N --> O[Run startup checks]
-```
-
 | Step | Request | Behavior |
 | --- | --- | --- |
 | 1 | FC06, register `100` = `10012` | Start a new update session. |
